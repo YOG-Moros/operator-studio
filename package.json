@@ -1,0 +1,14 @@
+{
+  "name": "operator-studio",
+  "version": "0.2.0",
+  "description": "自制干员与跨版本 Mod 工作台 · Stronghold Protocol 0.4.2",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node test/studio.test.mjs"
+  }
+}
